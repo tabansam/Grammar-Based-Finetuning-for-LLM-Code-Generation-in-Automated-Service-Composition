@@ -1,0 +1,57 @@
+{
+ "data": "../../data/dataset.jsonl.gz",
+ "model": "google/gemma-4-E4B",
+ "out": "../../models/gemma4-code",
+ "target": "code",
+ "spec_format": "compact",
+ "epochs": 3,
+ "batch_size": 1,
+ "accumulation": 8,
+ "lr": 0.0002,
+ "warmup": 0.05,
+ "max_tokens": 12000,
+ "validation_share": 0.1,
+ "test_share": 0.2,
+ "seed": 0,
+ "full": false,
+ "lora_rank": 16,
+ "four_bit": false,
+ "no_checkpointing": false,
+ "limit": 0,
+ "ecosystems": {
+  "train": [
+   "eco02_telecom_contracts_with_device_logistics",
+   "eco03_a_regulated_crowdfunding_platform_verifies",
+   "eco05_auto_insurance_claims_are_assessed",
+   "eco07_it_service_desk_with_configuration",
+   "eco09_car_rental_with_connected_vehicle",
+   "eco10_municipal_permit_applications_fee_collection",
+   "eco12_online_retail_with_card_payment",
+   "eco13_smart_home_energy_management_with",
+   "eco14_subscription_streaming_with_recurring_billing",
+   "eco16_veterinary_care_with_pet_insurance",
+   "eco17_b2b_invoicing_with_bank_collection",
+   "eco19_university_enrolment_with_course_management",
+   "eco21_a_company_recruits_candidates_verifies",
+   "eco23_residential_property_rental_with_applicant",
+   "eco24_pharmacy_e_prescriptions_with_health",
+   "eco25_fitness_memberships_with_class_booking",
+   "eco26_event_ticketing_with_venue_management",
+   "eco27_grocery_delivery_with_store_inventory",
+   "eco28_a_telecommunications_retailer_sells_mobile"
+  ],
+  "validation": [
+   "eco08_restaurant_ordering_with_online_payments",
+   "eco20_a_discrete_manufacturer_produces_finished",
+   "eco22_conference_management_with_attendee_registration"
+  ],
+  "test": [
+   "eco01_grocery_delivery_with_retailer_inventory",
+   "eco04_agricultural_supply_commerce_with_forecast",
+   "eco06_hospital_care_with_laboratory_diagnostics",
+   "eco11_electric_vehicle_charging_with_cross",
+   "eco15_freight_forwarding_with_customs_clearance",
+   "eco18_a_traveler_searches_and_books"
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "benchmark": "socbenchd",
+ "spec_format": "compact",
+ "variant": "finetuned",
+ "model": "google/gemma-4-E4B-it",
+ "overall": {
+  "queries": 550,
+  "syntax_valid": 0.9727,
+  "structurally_valid": 0.74,
+  "analysable": 0.9727,
+  "precision": 0.818,
+  "recall": 0.8886,
+  "f1": 0.846,
+  "complete": 0.6709,
+  "exact": 0.4418
+ },
+ "groups": {
+  "01-energy": {
+   "queries": 50,
+   "syntax_valid": 1.0,
+   "structurally_valid": 0.78,
+   "analysable": 1.0,
+   "precision": 0.7835,
+   "recall": 0.8767,
+   "f1": 0.8193,
+   "complete": 0.6,
+   "exact": 0.34
+  },
+  "02-materials": {
+   "queries": 50,
+   "syntax_valid": 0.92,
+   "structurally_valid": 0.64,
+   "analysable": 0.92,
+   "precision": 0.7701,
+   "recall": 0.8288,
+   "f1": 0.7933,
+   "complete": 0.64,
+   "exact": 0.46
+  },
+  "03-industrials": {
+   "queries": 50,
+   "syntax_valid": 0.96,
+   "structurally_valid": 0.86,
+   "analysable": 0.96,
+   "precision": 0.8455,
+   "recall": 0.9176,
+   "f1": 0.8756,
+   "complete": 0.76,
+   "exact": 0.48
+  },
+  "04-consumer discretionary": {
+   "queries": 50,
+   "syntax_valid": 0.98,
+   "structurally_valid": 0.8,
+   "analysable": 0.98,
+   "precision": 0.8449,
+   "recall": 0.8933,
+   "f1": 0.864,
+   "complete": 0.68,
+   "exact": 0.5
+  },
+  "05-consumer staples": {
+   "queries": 50,
+   "syntax_valid": 0.96,
+   "structurally_valid": 0.62,
+   "analysable": 0.96,
+   "precision": 0.771,
+   "recall": 0.8419,
+   "f1": 0.7974,
+   "complete": 0.54,
+   "exact": 0.32
+  },
+  "06-health care": {
+   "queries": 50,
+   "syntax_valid": 0.96,
+   "structurally_valid": 0.64,
+   "analysable": 0.96,
+   "precision": 0.8212,
+   "recall": 0.9171,
+   "f1": 0.8598,
+   "complete": 0.76,
+   "exact": 0.42
+  },
+  "07-financials": {
+   "queries": 50,
+   "syntax_valid": 0.98,
+   "structurally_valid": 0.84,
+   "analysable": 0.98,
+   "precision": 0.8614,
+   "recall": 0.9143,
+   "f1": 0.8844,
+   "complete": 0.76,
+   "exact": 0.52
+  },
+  "08-information technology": {
+   "queries": 50,
+   "syntax_valid": 0.96,
+   "structurally_valid": 0.76,
+   "analysable": 0.96,
+   "precision": 0.8209,
+   "recall": 0.8881,
+   "f1": 0.8489,
+   "complete": 0.66,
+   "exact": 0.48
+  },
+  "09-communication services": {
+   "queries": 50,
+   "syntax_valid": 0.98,
+   "structurally_valid": 0.76,
+   "analysable": 0.98,
+   "precision": 0.907,
+   "recall": 0.943,
+   "f1": 0.9188,
+   "complete": 0.8,
+   "exact": 0.66
+  },
+  "10-utilities": {
+   "queries": 50,
+   "syntax_valid": 1.0,
+   "structurally_valid": 0.72,
+   "analysable": 1.0,
+   "precision": 0.7592,
+   "recall": 0.8769,
+   "f1": 0.8057,
+   "complete": 0.56,
+   "exact": 0.32
+  },
+  "11-real estate": {
+   "queries": 50,
+   "syntax_valid": 1.0,
+   "structurally_valid": 0.72,
+   "analysable": 1.0,
+   "precision": 0.8135,
+   "recall": 0.8774,
+   "f1": 0.8387,
+   "complete": 0.62,
+   "exact": 0.36
+  }
+ }
+}

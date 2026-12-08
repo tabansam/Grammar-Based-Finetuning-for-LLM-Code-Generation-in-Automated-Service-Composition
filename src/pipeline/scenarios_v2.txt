@@ -1,0 +1,38 @@
+# Business scenarios for the second dataset (run 3). None of them repeats the domain of a test or
+# validation ecosystem of the first dataset (grocery delivery, agricultural supply, hospital care,
+# EV charging, freight forwarding, travel booking; restaurant ordering, discrete manufacturing,
+# conference management), and no medical, travel or food-delivery domain is used.
+retail banking with loan origination and credit bureau checks
+securities brokerage with market data feeds and tax reporting
+public transport ticketing with fare payments and passenger notifications
+ride hailing with driver dispatch and trip payments
+parking management with license plate recognition and resident permits
+municipal waste collection with route planning and household billing
+water utility with smart meters and customer service
+legal case management with electronic signatures and time billing
+real estate sales with property listings, viewings and mortgage pre-approval
+construction projects with subcontractor management and equipment rental
+public library lending with catalogue search and late fees
+museum operations with exhibition scheduling and visitor ticketing
+online learning platform with course marketplace and certificates
+school administration with timetables and parent communication
+news publishing with editorial workflow and paywall subscriptions
+digital advertising with campaign management and publisher billing
+cloud hosting with resource provisioning and usage billing
+cybersecurity incident response with threat intelligence and case tracking
+employee onboarding with equipment provisioning and identity management
+freelance marketplace with contracts, time tracking and payouts
+nonprofit fundraising with donor management and tax receipts
+amateur sports league with match scheduling, referees and memberships
+coworking spaces with desk booking, access control and invoicing
+fashion e-commerce with returns processing and warehouse restocking
+beverage wholesale with retailer orders and excise tax reporting
+vehicle fleet maintenance with parts procurement and workshop scheduling
+pet sitting marketplace with bookings, sitter verification and reviews
+online game publishing with player accounts, in-game purchases and support tickets
+print-on-demand with print partner routing and parcel shipping
+social benefits administration with eligibility checks and payments
+car dealership with vehicle inventory, financing and trade-ins
+translation agency with project management and translator payouts
+software licensing with license keys, resellers and renewals
+music distribution with royalty accounting and streaming platform delivery

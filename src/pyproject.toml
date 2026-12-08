@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "service-composition-grammar"
+version = "0.1.0"
+description = "Grammar-based generation of training data for LLM service composition"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fuzzingbook>=1.2.2",
+  "openapi_spec_validator",
+  "jsonschema>=4",
+  "openai>=1.40",
+  "python-dotenv",
+]
+
+[tool.setuptools]
+py-modules = []

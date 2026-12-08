@@ -1,0 +1,13 @@
+{
+ "model": "google/gemma-4-E4B-it",
+ "variant": "finetuned",
+ "part": "test",
+ "samples": 180,
+ "syntax_valid": 1.0,
+ "structurally_valid": 0.8944,
+ "endpoint_precision": 0.9292,
+ "endpoint_recall": 0.9657,
+ "endpoint_f1": 0.9442,
+ "exact_sequence": 0.8111,
+ "execution_passed": 0.5333
+}

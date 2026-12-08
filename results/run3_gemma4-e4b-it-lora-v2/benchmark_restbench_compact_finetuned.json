@@ -1,0 +1,41 @@
+{
+ "benchmark": "restbench",
+ "spec_format": "compact",
+ "variant": "finetuned",
+ "model": "google/gemma-4-E4B-it",
+ "overall": {
+  "queries": 157,
+  "syntax_valid": 1.0,
+  "structurally_valid": 0.6879,
+  "analysable": 1.0,
+  "precision": 0.8369,
+  "recall": 0.8424,
+  "f1": 0.8309,
+  "complete": 0.6815,
+  "exact": 0.5796
+ },
+ "groups": {
+  "spotify": {
+   "queries": 57,
+   "syntax_valid": 1.0,
+   "structurally_valid": 0.1579,
+   "analysable": 1.0,
+   "precision": 0.7474,
+   "recall": 0.7383,
+   "f1": 0.734,
+   "complete": 0.4561,
+   "exact": 0.4035
+  },
+  "tmdb": {
+   "queries": 100,
+   "syntax_valid": 1.0,
+   "structurally_valid": 0.99,
+   "analysable": 1.0,
+   "precision": 0.888,
+   "recall": 0.9017,
+   "f1": 0.8862,
+   "complete": 0.81,
+   "exact": 0.68
+  }
+ }
+}
