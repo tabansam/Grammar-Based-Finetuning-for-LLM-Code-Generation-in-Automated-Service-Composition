@@ -193,7 +193,7 @@ services_used, specs {key: OpenAPI}, sequence [{service, operationId, method, pa
 | `results/run1_gemma4-e4b-lora/` | run 1 (base model, dataset v1), plus the base model and the prompted baseline |
 | `results/run2_gemma4-e4b-it-lora/` | run 2 (instruction-tuned model, dataset v1) |
 | `results/run3_gemma4-e4b-it-lora-v2/` | run 3 (instruction-tuned model, dataset v2) |
-| `docs/scripts/` | error analysis, paired tests, memory measurement and benchmark script used in the thesis |
+| `docs/scripts/` | error analysis, paired tests, tolerant re-scoring of the execution check, memory measurement and benchmark script used in the thesis |
 
 Each result directory contains the training configuration, the loss history and,
 per evaluated model, the generated answers with their scores (`*.jsonl`) and the
@@ -203,8 +203,16 @@ without generating new answers, for example:
 ```bash
 cd src/finetuning
 python evaluate.py --run ../../results/run2_gemma4-e4b-it-lora --rescore
-python ../../docs/scripts/paired_tests.py <answers A>.jsonl <answers B>.jsonl endpoint_f1 execution_passed
+# test split: clustered by task (five samples per task are not independent)
+python ../../docs/scripts/paired_tests.py <answers A>.jsonl <answers B>.jsonl endpoint_f1 execution_passed --cluster task
+# tolerant execution check (T1: additional fields, T2: also implied literals);
+# --suffix writes copies with the fields execution_t1/execution_t2 for paired_tests.py
+python ../../docs/scripts/tolerant_execution.py ../../data/dataset_v2.jsonl.gz <answers>.jsonl --suffix _tol
 ```
+
+SOCBench-D comparisons in the thesis use `--cluster task`, which groups the ten
+requests of one benchmark instance and sector (same five services); RestBench
+comparisons use the default (per request).
 
 The benchmarks require a clone of [SOCBench](https://github.com/IAAS/SOCBench)
 (`--socbench <path>`). The fine-tuned models themselves are not included.
